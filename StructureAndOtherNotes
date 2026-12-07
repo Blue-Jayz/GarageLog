@@ -1,0 +1,37 @@
+Structure
+
+GarageLog/
+|-- main.py
+|-- models.py
+|-- csv_storage.py
+|-- auth.py
+|-- validators.py
+|-- constants.py
+|-- requirements.txt
+|-- README.md
+|-- gui/
+|    |-- __init__.py
+|    |-- login_window.py
+|    |-- main_window.py
+|    |-- cars_frame.py
+|    |-- logs_frame.py
+|    |-- add_car_dialog.py
+|    |-- add_record_dialog.py
+|    |-- ui_login_window.py
+|    |-- ui_main_window.py
+|    |-- ui_cars_frame.py
+|    |-- ui_logs_frame.py
+|    |-- ui_add_car_dialog.py
+|    |-- ui_add_record_dialog.py
+|-- ui/
+|    |-- login_window.ui
+|    |-- main_window.ui
+|    |-- cars_frame.ui
+|    |-- logs_frame.ui
+|    |-- add_car_dialog.ui
+|    |-- add_record_dialog.ui
+|-- images/
+|    |-- sedan.png, coupe.png, suv.png, truck.png,
+|    |-- hatchback.png, van.png, convertible.png,
+|-- data/
+|   |--  (This will be created when the program starts for the first time.)
