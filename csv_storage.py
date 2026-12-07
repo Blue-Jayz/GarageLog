@@ -4,7 +4,7 @@ import os
 import csv
 import constants
 
-def create_csv_if_not_found(file_path=None, headers=None):
+def create_csv_if_not_found(file_path, headers):
     pass
 
 def initialize_csv():
