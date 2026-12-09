@@ -3,5 +3,5 @@
 class MainWindow:
 
     def __init__(self):
-        """starts this dashboard for the logged in user"""
+        """starts this dashboard for the logged-in user"""
         pass

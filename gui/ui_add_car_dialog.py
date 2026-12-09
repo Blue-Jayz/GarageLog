@@ -1,4 +1,4 @@
-# Form implementation generated from reading ui file 'ui/add_car_dialog.ui'
+# Form implementation generated from reading ui file 'add_car_dialog.ui'
 #
 # Created by: PyQt6 UI code generator 6.12.1
 #
@@ -46,24 +46,12 @@ class Ui_AddCarDialog(object):
         self.makeLabel.setFont(font)
         self.makeLabel.setObjectName("makeLabel")
         self.formLayout.setWidget(1, QtWidgets.QFormLayout.ItemRole.LabelRole, self.makeLabel)
-        self.makeLineEdit = QtWidgets.QLineEdit(parent=AddCarDialog)
-        font = QtGui.QFont()
-        font.setPointSize(10)
-        self.makeLineEdit.setFont(font)
-        self.makeLineEdit.setObjectName("makeLineEdit")
-        self.formLayout.setWidget(1, QtWidgets.QFormLayout.ItemRole.FieldRole, self.makeLineEdit)
         self.modelLabel = QtWidgets.QLabel(parent=AddCarDialog)
         font = QtGui.QFont()
         font.setPointSize(10)
         self.modelLabel.setFont(font)
         self.modelLabel.setObjectName("modelLabel")
         self.formLayout.setWidget(2, QtWidgets.QFormLayout.ItemRole.LabelRole, self.modelLabel)
-        self.modelLineEdit = QtWidgets.QLineEdit(parent=AddCarDialog)
-        font = QtGui.QFont()
-        font.setPointSize(10)
-        self.modelLineEdit.setFont(font)
-        self.modelLineEdit.setObjectName("modelLineEdit")
-        self.formLayout.setWidget(2, QtWidgets.QFormLayout.ItemRole.FieldRole, self.modelLineEdit)
         self.bodyTypeLabel = QtWidgets.QLabel(parent=AddCarDialog)
         font = QtGui.QFont()
         font.setPointSize(10)
@@ -85,6 +73,12 @@ class Ui_AddCarDialog(object):
         self.mileageLineEdit.setFont(font)
         self.mileageLineEdit.setObjectName("mileageLineEdit")
         self.formLayout.setWidget(4, QtWidgets.QFormLayout.ItemRole.FieldRole, self.mileageLineEdit)
+        self.makeComboBox = QtWidgets.QComboBox(parent=AddCarDialog)
+        self.makeComboBox.setObjectName("makeComboBox")
+        self.formLayout.setWidget(1, QtWidgets.QFormLayout.ItemRole.FieldRole, self.makeComboBox)
+        self.modelComboBox = QtWidgets.QComboBox(parent=AddCarDialog)
+        self.modelComboBox.setObjectName("modelComboBox")
+        self.formLayout.setWidget(2, QtWidgets.QFormLayout.ItemRole.FieldRole, self.modelComboBox)
         self.verticalLayout.addLayout(self.formLayout)
         self.horizontalLayout_2 = QtWidgets.QHBoxLayout()
         self.horizontalLayout_2.setObjectName("horizontalLayout_2")
@@ -123,3 +117,13 @@ class Ui_AddCarDialog(object):
         self.errorLabel.setText(_translate("AddCarDialog", "error message"))
         self.cancelButton.setText(_translate("AddCarDialog", "Cancel"))
         self.saveButton.setText(_translate("AddCarDialog", "Save"))
+
+
+if __name__ == "__main__":
+    import sys
+    app = QtWidgets.QApplication(sys.argv)
+    AddCarDialog = QtWidgets.QDialog()
+    ui = Ui_AddCarDialog()
+    ui.setupUi(AddCarDialog)
+    AddCarDialog.show()
+    sys.exit(app.exec())

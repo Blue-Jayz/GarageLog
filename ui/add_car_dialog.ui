@@ -74,15 +74,6 @@
        </property>
       </widget>
      </item>
-     <item row="1" column="1">
-      <widget class="QLineEdit" name="makeLineEdit">
-       <property name="font">
-        <font>
-         <pointsize>10</pointsize>
-        </font>
-       </property>
-      </widget>
-     </item>
      <item row="2" column="0">
       <widget class="QLabel" name="modelLabel">
        <property name="font">
@@ -92,15 +83,6 @@
        </property>
        <property name="text">
         <string>Model:</string>
-       </property>
-      </widget>
-     </item>
-     <item row="2" column="1">
-      <widget class="QLineEdit" name="modelLineEdit">
-       <property name="font">
-        <font>
-         <pointsize>10</pointsize>
-        </font>
        </property>
       </widget>
      </item>
@@ -142,6 +124,12 @@
         <string>84259</string>
        </property>
       </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QComboBox" name="makeComboBox"/>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="modelComboBox"/>
      </item>
     </layout>
    </item>
