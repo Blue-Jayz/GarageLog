@@ -39,7 +39,12 @@ class LogsFrame(QWidget):
         self.ui.carTitleLabel.setText(f'{car.year} {car.make} {car.model}')
         self.ui.carMileageLabel.setText(f'Your current mileage: {car.current_mileage:,} mi')
 
-        img_path = os.path.join(constants.IMAGES_DIRECTORY, f'{car.body_type.lower()}.png')
+        if car.body_type in constants.BODY_TYPE_IMAGES:
+            img_name = constants.BODY_TYPE_IMAGES[car.body_type]
+        else:
+            img_name = "other.png"
+
+        img_path = os.path.join(constants.IMAGES_DIRECTORY, img_name)
         if os.path.exists(img_path):
             self.ui.carImageLabel.setPixmap(QPixmap(img_path))
         else:

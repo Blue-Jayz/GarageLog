@@ -38,9 +38,14 @@ class CarsFrame(QWidget):
         for row in range(len(self.cars)):
             car = self.cars[row]
 
-            #loads up the matching car body images if it is real
+            #loads up the matching car body image
             icon_item = QTableWidgetItem()
-            img_path = os.path.join(constants.IMAGES_DIRECTORY, f"{car.body_type.lower()}.png")
+            if car.body_type in constants.BODY_TYPE_IMAGES:
+                img_name = constants.BODY_TYPE_IMAGES[car.body_type]
+            else:
+                img_name = "other.png"
+
+            img_path = os.path.join(constants.IMAGES_DIRECTORY, img_name)
             if os.path.exists(img_path):
                 icon_item.setIcon(QIcon(img_path))
 
@@ -49,7 +54,6 @@ class CarsFrame(QWidget):
             self.ui.carsTable.setItem(row, 2, QTableWidgetItem(car.make))
             self.ui.carsTable.setItem(row, 3, QTableWidgetItem(car.model))
             self.ui.carsTable.setItem(row, 4, QTableWidgetItem(f'{car.current_mileage:,} mi'))
-
     def add_car(self):
         #opens the add car dialog
         dialog = AddCarDialog(self.user.user_id)

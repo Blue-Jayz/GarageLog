@@ -76,39 +76,39 @@ SERVICE_TYPES = [
     "Other (write in notes)"
 ]
 
-BODY_TYPES = [
-    "Sedan",
-    "Coupe",
-    "Hatchback",
-    "Station Wagon",
-    "Convertible-Cabriolet",
-    "Roadster",
-    "Sports Car",
-    "Microcar-Kei Car",
-    "Limousine",
-    "SUV",
-    "Compact SUV",
-    "Mid-Size SUV",
-    "Full-Size SUV",
-    "Crossover (CUV)",
-    "Pickup Truck",
-    "Compact Pickup",
-    "Full-Size Pickup",
-    "Heavy-Duty Truck",
-    "Flatbed Truck",
-    "Chassis Cab",
-    "Off-Road-4x4",
-    "Minivan",
-    "Cargo Van",
-    "Passenger Van",
-    "Camper Van-RV",
-    "Box Truck",
-    "Utility-Service Truck",
-    "Bus-Shuttle",
-    "Motorcycle",
-    "ATV-UTV",
-    "Other"
-]
+BODY_TYPE_IMAGES = {
+    "Sedan": "sedan.png",
+    "Coupe": "coupe.png",
+    "Hatchback": "hatchback.png",
+    "Station Wagon": "station_wagon.png",
+    "Convertible / Cabriolet": "convertable.png",
+    "Roadster": "roadster.png",
+    "Sports Car": "sports_car.png",
+    "Microcar / Kei Car": "microcar-keicar.png",
+    "Limousine": "limousine.png",
+    "SUV": "suv.png",
+    "Compact SUV": "Compact SUV.png",
+    "Mid-Size SUV": "mid-size suv.png",
+    "Full-Size SUV": "full-size SUV.png",
+    "Crossover (CUV)": "crossover.png",
+    "Pickup Truck": "pickup truck.png",
+    "Compact Pickup": "compact truck.png",
+    "Full-Size Pickup": "fullsize pickup truck.png",
+    "Heavy-Duty Truck": "heavyduty truck.png",
+    "Flatbed Truck": "flatbed truck.png",
+    "Chassis Cab": "chassis cab.png",
+    "Off-Road / 4x4": "offroad 4x4.png",
+    "Minivan": "minivan.png",
+    "Cargo Van": "cargo van.png",
+    "Passenger Van": "passenger van.png",
+    "Camper Van / RV": "campervan-rv.png",
+    "Box Truck": "box truck.png",
+    "Utility / Service Truck": "utility service truck.png",
+    "Bus / Shuttle": "bus-shuttle.png",
+    "Other": "other.png",
+}
+
+BODY_TYPES = list(BODY_TYPE_IMAGES.keys())
 
 CAR_MAKES_MODELS = {
     "Acura": [
