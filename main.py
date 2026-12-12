@@ -1,19 +1,21 @@
-"""The main file so entry point"""
+#the main file so entry point
+
 import sys
 from PyQt6.QtWidgets import QApplication
 from gui.login_window import LoginWindow
-from gui.main_window import MainWindow
+import csv_storage
 
 
 def main():
-    """starts the storage, makes the PyQt6 applications, and starts the GUI"""
-    # makes application show windows
-    application = QApplication([])
+    #sets up all the storage and runs the gui
+    csv_storage.start_csv()
+    app = QApplication(sys.argv)
 
-    login_window = LoginWindow()
-    login_window.show()
+    window = LoginWindow()
+    window.show()
 
-    application.exec()
+    sys.exit(app.exec())
+
 
 if __name__ == "__main__":
     main()

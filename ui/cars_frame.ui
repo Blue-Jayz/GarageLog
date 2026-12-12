@@ -45,7 +45,7 @@
         <enum>Qt::LeftToRight</enum>
        </property>
        <property name="text">
-        <string>99999 cars</string>
+        <string>0 cars</string>
        </property>
        <property name="alignment">
         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
@@ -96,6 +96,9 @@
      <attribute name="verticalHeaderVisible">
       <bool>false</bool>
      </attribute>
+     <attribute name="verticalHeaderDefaultSectionSize">
+      <number>68</number>
+     </attribute>
      <column>
       <property name="text">
        <string/>
@@ -118,7 +121,7 @@
      </column>
      <column>
       <property name="text">
-       <string>Milage</string>
+       <string>Mileage</string>
       </property>
      </column>
     </widget>
@@ -131,7 +134,7 @@
         <enum>Qt::Horizontal</enum>
        </property>
        <property name="sizeType">
-        <enum>QSizePolicy::Fixed</enum>
+        <enum>QSizePolicy::Expanding</enum>
        </property>
        <property name="sizeHint" stdset="0">
         <size>
@@ -168,7 +171,7 @@
         <enum>Qt::Horizontal</enum>
        </property>
        <property name="sizeType">
-        <enum>QSizePolicy::Fixed</enum>
+        <enum>QSizePolicy::Expanding</enum>
        </property>
        <property name="sizeHint" stdset="0">
         <size>

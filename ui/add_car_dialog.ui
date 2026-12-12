@@ -74,15 +74,6 @@
        </property>
       </widget>
      </item>
-     <item row="1" column="1">
-      <widget class="QLineEdit" name="makeLineEdit">
-       <property name="font">
-        <font>
-         <pointsize>10</pointsize>
-        </font>
-       </property>
-      </widget>
-     </item>
      <item row="2" column="0">
       <widget class="QLabel" name="modelLabel">
        <property name="font">
@@ -92,15 +83,6 @@
        </property>
        <property name="text">
         <string>Model:</string>
-       </property>
-      </widget>
-     </item>
-     <item row="2" column="1">
-      <widget class="QLineEdit" name="modelLineEdit">
-       <property name="font">
-        <font>
-         <pointsize>10</pointsize>
-        </font>
        </property>
       </widget>
      </item>
@@ -117,7 +99,13 @@
       </widget>
      </item>
      <item row="3" column="1">
-      <widget class="QComboBox" name="bodyTypeComboBox"/>
+      <widget class="QComboBox" name="bodyTypeComboBox">
+       <property name="font">
+        <font>
+         <pointsize>10</pointsize>
+        </font>
+       </property>
+      </widget>
      </item>
      <item row="4" column="0">
       <widget class="QLabel" name="mileageLabel">
@@ -140,6 +128,24 @@
        </property>
        <property name="placeholderText">
         <string>84259</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QComboBox" name="makeComboBox">
+       <property name="font">
+        <font>
+         <pointsize>10</pointsize>
+        </font>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="modelComboBox">
+       <property name="font">
+        <font>
+         <pointsize>10</pointsize>
+        </font>
        </property>
       </widget>
      </item>

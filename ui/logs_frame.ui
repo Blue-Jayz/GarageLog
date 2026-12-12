@@ -91,7 +91,7 @@
         </widget>
        </item>
        <item>
-        <widget class="QLabel" name="carMilageLabel">
+        <widget class="QLabel" name="carMileageLabel">
          <property name="font">
           <font>
            <pointsize>10</pointsize>
